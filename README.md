@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة oslo_log للغة APL
 
 مكتبة oslo_log للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `oslo_log`.
